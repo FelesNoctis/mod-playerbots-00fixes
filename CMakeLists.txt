@@ -9,6 +9,6 @@
 # NAME_MAX is already defined as a preprocessor macro (#define NAME_MAX 255) in the Linux system header /usr/include/linux/limits.h
 # Force-include the macro fix for mod-playerbots
 # 
-if(TARGET modules_mod-playerbots)
-    target_compile_options(modules_mod-playerbots PRIVATE -include "${CMAKE_CURRENT_LIST_DIR}/src/coa_macro_fix.h")
-endif()
+# if(TARGET modules_mod-playerbots)
+#     target_compile_options(modules_mod-playerbots PRIVATE -include "${CMAKE_CURRENT_LIST_DIR}/src/coa_macro_fix.h")
+# endif()

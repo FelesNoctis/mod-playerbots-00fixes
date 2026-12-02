@@ -4,7 +4,7 @@
 
 ### Quick and dirty fix(es) to correct the below issue(s):
 
-`2026-12-02`, [96c8d7d](https://github.com/Zyth45/mod-playerbots/commit/96c8d7d03dd64118c7b11fab97ee76f8540acff9)  
+~~`2026-12-02`, [96c8d7d](https://github.com/Zyth45/mod-playerbots/commit/96c8d7d03dd64118c7b11fab97ee76f8540acff9)~~ | DISABLED! Fixed in Playerbots [a3efaa8](https://github.com/Zyth45/mod-playerbots/commit/a3efaa8d799672b11fc26e75e4c7aa5bc57820e3)
 NAME_MAX is already defined as a preprocessor macro (#define NAME_MAX 255) in the Linux system header /usr/include/linux/limits.h
 ```cpp
 /mod-playerbots/src/Ai/Coa/Social/CoaMindLegends.h:22:18: error: expected unqualified-id
